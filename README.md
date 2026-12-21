@@ -1,2 +1,2 @@
-# Vartax-Logic-Solution
+# Vartax-Logic
 website of IT solution
